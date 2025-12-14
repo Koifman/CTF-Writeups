@@ -1,4 +1,4 @@
-# MCPoison CTF Writeup: Exploiting Cursor's MCP Trust Bypass (CVE-2025-54136)
+# My Clematis
 
 *A deep dive into a CTF challenge involving Git forensics, malicious commits, and the MCPoison vulnerability*
 

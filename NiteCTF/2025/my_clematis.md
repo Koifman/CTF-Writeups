@@ -174,29 +174,3 @@ nite{CVE-2025-54136_c0df0ebeb988e991418029e3021fb7f8542068b2_31.jpg.ps1}
 ```
 
 ---
-
-## Key Takeaways
-
-### For Defenders:
-
-- **Git History Auditing**: Don't trust commit timestamps - attackers can manipulate them to hide malicious activity
-- **MCP Security**: Treat MCP configurations as executable code and re-validate them after Git updates
-- **File Extension Awareness**: PowerShell can execute `.ps1` files regardless of double extensions like `.jpg.ps1`
-- **Principle of Least Privilege**: MCP servers should not have `-ExecutionPolicy Bypass` permissions
-
-### For CTF Players:
-
-- **Check All Commit Authors**: Malicious actors often use different author names
-- **Examine Timestamps**: Anomalous dates (far future/past) are red flags
-- **Decode Obfuscation Layers**: PowerShell attacks often use nested Base64 encoding
-- **Follow the Attack Chain**: Map out how each component connects to understand the full exploitation path
-
----
-
-## Conclusion
-
-This CTF challenge provided excellent practice in Git forensics, malware analysis, and understanding modern development tool vulnerabilities. The MCPoison vulnerability (CVE-2025-54136) represents a real-world security concern for AI-assisted development environments where the line between helpful automation and security risk becomes blurred.
-
-The combination of Git manipulation, configuration file exploitation, and multi-stage payload delivery demonstrates how attackers can abuse trusted development workflows to achieve code execution.
-
-*Happy hacking, and always validate your MCP configurations! 🔍*
